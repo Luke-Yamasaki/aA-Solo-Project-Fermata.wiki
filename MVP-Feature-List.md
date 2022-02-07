@@ -31,3 +31,8 @@
 * Logged in users can reply to a comment
 * Logged in users can edit and delete their own replies
 * All users can view replies on comments
+
+## Bonus. Discover page that sorts and filters by album, track, artist, genre or date uploaded
+## Bonus. Elaborate music player with visuals
+## Bonus. Download albums and tracks 
+## Bonus. Profile pages with a tree diagram showing who credited the selected user 
