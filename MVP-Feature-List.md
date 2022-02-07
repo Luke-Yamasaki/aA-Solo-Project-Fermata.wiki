@@ -31,13 +31,3 @@
 * Logged in users can reply to a comment
 * Logged in users can edit and delete their own replies
 * All users can view replies on comments
-
-## 7. Production README
-* Explanation of what the app does
-* How to start development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
