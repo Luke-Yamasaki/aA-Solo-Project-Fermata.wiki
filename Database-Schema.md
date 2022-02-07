@@ -53,16 +53,42 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| user_Id     | integer   | not null, foreign key |
+| album_Id    | integer   | optional, foreign key |
+| title       | varchar   | not null              |
+| content     | text      |                       |
+| rating      | integer   | not null              |
+| updated_at  | timestamp | not null              |
+| created_at  | timestamp | not null              |
+
+# Comments
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_Id     | integer   | not null, foreign key |
+| track_Id    | integer   | optional, foreign key |
 | content     | text      | not null              |
-| userId      | integer   | not null, foreign key |
-| answerId    | integer   | not null, foreign key |
-|             |           |                       |
+| likes       | integer   |                       |
+| updated_at  | timestamp | not null              |
+| created_at  | timestamp | not null              |
+
+# Replies
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_Id     | integer   | not null, foreign key |
+| track_Id    | integer   | optional, foreign key |
+| comment_Id  | integer   | optional, foreign key |
+| content     | text      | not null              |
+| likes       | integer   |                       |
+| updated_at  | timestamp | not null              |
+| created_at  | timestamp | not null              |
 
 # Likes
 | column name | data type | details               |
 |-------------|-----------|-----------------------| 
 | id          | integer   | not null, primary key |
-| userId      | integer   | not null, foreign key |
-| answerId    | integer   | foreign key           |
-| commentId   | integer   | foreign key           |
-| questionId  | integer   | foreign key           |
+| user_Id     | integer   | not null, foreign key |
+| track_Id    | integer   | foreign key           |
+| comment_Id  | integer   | foreign key           |
+| reply_Id     | integer   | foreign key           |
